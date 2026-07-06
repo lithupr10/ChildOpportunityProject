@@ -1,6 +1,0 @@
-{
-  "name": "Child Opportunity and Activity Planner",
-  "description": "A clean, modern, and parent-friendly dashboard for managing children's growth, discovering nearby library activities, scheduling events, and receiving alerts.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
