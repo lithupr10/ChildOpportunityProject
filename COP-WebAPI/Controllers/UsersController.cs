@@ -5,13 +5,12 @@ using Microsoft.EntityFrameworkCore;
 
 namespace COP_WebAPI.Controllers
 {
+    [ApiController]
+    [Route("api/[controller]")]
     public class UsersController : Controller
     {
         private readonly ApplicationDbContext _context;
-        public IActionResult Index()
-        {
-            return View();
-        }
+        
 
         public UsersController(ApplicationDbContext context)
         {

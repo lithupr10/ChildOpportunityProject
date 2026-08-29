@@ -6,12 +6,10 @@ using Microsoft.EntityFrameworkCore;
 
 namespace COP_WebAPI.Controllers
 {
+    [ApiController]
+    [Route("api/[controller]")]
     public class ChildrenController : Controller
     {
-        public IActionResult Index()
-        {
-            return View();
-        }
 
         private readonly ApplicationDbContext _context;
 
